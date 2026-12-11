@@ -18,7 +18,8 @@ while True:
     print("4. Display All Books")
     print("5. Borrow Book")
     print("6. Return Book")
-    print("7. Exit")
+    print("7. view borrow books")
+    print("8. Exit")
 
     choice = input("Enter your choice: ")
 
@@ -63,6 +64,10 @@ while True:
             library.return_book(book_id, user)
 
         elif choice == "7":
+
+            library.display_borrowed_books()
+
+        elif choice == "8":
 
             print("Thank you for using Library Management System!")
             break

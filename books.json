@@ -27,7 +27,7 @@
         "book_id": 102,
         "title": "Indias economy",
         "author": "M M singh",
-        "is_available": true
+        "is_available": false
     },
     {
         "book_id": 108,

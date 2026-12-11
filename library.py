@@ -124,3 +124,19 @@ class Library:
         self.save_books()
 
         print("Book returned successfully!")
+
+        # Display borrowed books
+    def display_borrowed_books(self):
+        borrowed_books = [
+            book for book in self.books.values()
+            if not book.is_available
+        ]
+
+        if not borrowed_books:
+            print("No borrowed books found!")
+            return
+
+        print("\n--- BORROWED BOOKS ---")
+
+        for book in borrowed_books:
+            book.display_info()
