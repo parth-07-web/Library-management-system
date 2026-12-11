@@ -1,0 +1,38 @@
+[
+    {
+        "book_id": 101,
+        "title": "python book",
+        "author": "john",
+        "is_available": true
+    },
+    {
+        "book_id": 103,
+        "title": "Artifical intellegence",
+        "author": "Harry",
+        "is_available": true
+    },
+    {
+        "book_id": 104,
+        "title": "Machin learninge",
+        "author": "unknown",
+        "is_available": true
+    },
+    {
+        "book_id": 105,
+        "title": "Rich dad poor dad",
+        "author": "T. Kiyosaki",
+        "is_available": true
+    },
+    {
+        "book_id": 102,
+        "title": "Indias economy",
+        "author": "M M singh",
+        "is_available": true
+    },
+    {
+        "book_id": 108,
+        "title": "INDIAN STOCK RESERCH",
+        "author": "Rakesh jun jun wala",
+        "is_available": true
+    }
+]
